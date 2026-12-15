@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0007-reverse-integer) |
+| [0029-divide-two-integers](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0029-divide-two-integers) |
 | [0043-multiply-strings](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0043-multiply-strings) |
 | [0070-climbing-stairs](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0070-climbing-stairs) |
 | [0400-nth-digit](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0400-nth-digit) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0029-divide-two-integers) |
 | [0287-find-the-duplicate-number](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0389-find-the-difference](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0389-find-the-difference) |
 ## Pigeonhole Principle
