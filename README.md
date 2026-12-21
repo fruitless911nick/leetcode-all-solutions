@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0682-baseball-game](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0682-baseball-game) |
 | [0705-design-hashset](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0705-design-hashset) |
 | [0812-largest-triangle-area](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0812-largest-triangle-area) |
 | [0904-fruit-into-baskets](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0904-fruit-into-baskets) |
@@ -162,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0043-multiply-strings) |
 | [0415-add-strings](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0415-add-strings) |
+| [0682-baseball-game](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0682-baseball-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0225-implement-stack-using-queues) |
+| [0682-baseball-game](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0682-baseball-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/fruitless911nick/leetcode-all-solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
